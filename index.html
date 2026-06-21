@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seetamraju Naga Varshita - Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="nav-logo">&lt;SNV/&gt;</a>
+            
+            <div class="nav-right">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <span class="sun-icon">&#9728;</span>
+                    <span class="moon-icon">&#9790;</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-image-wrapper">
+                <img src="profile.jpg" alt="Seetamraju Naga Varshita" class="hero-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="avatar-fallback" style="display: none;">SNV</div>
+            </div>
+            <h1 class="hero-name reveal">Seetamraju Naga Varshita</h1>
+            <p class="hero-title reveal">Computer Science Student &amp; Web Developer</p>
+            <a href="#contact" class="btn btn-primary reveal">Get In Touch</a>
+            <div class="hero-scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-heading reveal">About Me</h2>
+            <div class="about-card reveal">
+                <p>
+                    I am a passionate Computer Science student interested in web development and emerging technologies.
+                    I enjoy building websites, learning new programming skills, and working on innovative projects.
+                    Currently entering my 3rd year of B.Tech at J.B. Institute of Engineering and Technology,
+                    I blend problem-solving abilities with creativity to build effective and innovative web-based solutions.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- ========== EDUCATION SECTION ========== -->
+    <section id="education" class="section section--alt">
+        <div class="container">
+            <h2 class="section-heading reveal">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-badge">Current</span>
+                        <h3>B.Tech — Computer Science and Engineering</h3>
+                        <p class="timeline-institution">J.B. Institute of Engineering and Technology (JBIET) &bull; 3rd Year</p>
+                        <p class="timeline-detail">
+                            Knowledge of Data Structures, Algorithms, Object-Oriented Programming,
+                            Database Management Systems, and modern web technologies.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>Intermediate</h3>
+                        <p class="timeline-institution">Resonance Junior College</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>SSC</h3>
+                        <p class="timeline-institution">Geetanjali High School</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== SKILLS SECTION ========== -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-heading reveal">Skills</h2>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-icon">&#60;/&#62;</div>
+                    <h3>Programming Languages &amp; Core Concepts</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Artificial Intelligence</span>
+                    </div>
+                </div>
+                <!-- Web Technologies -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-icon">&#127760;</div>
+                    <h3>Web Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React.js</span>
+                    </div>
+                </div>
+                <!-- Tools & Platforms -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-icon">&#128736;</div>
+                    <h3>Tools &amp; Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">GitHub</span>
+                    </div>
+                </div>
+                <!-- Soft Skills -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-icon">&#129309;</div>
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Teamwork</span>
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section id="projects" class="section section--alt">
+        <div class="container">
+            <h2 class="section-heading reveal">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-card-header">
+                        <span class="project-icon">&#128176;</span>
+                        <span class="project-tech-badge">Python</span>
+                    </div>
+                    <h3>Currency Converter</h3>
+                    <p>
+                        Developed a Python-based Currency Converter application that enables users to convert
+                        values between different currencies using exchange rates. The project demonstrates core
+                        Python programming concepts, user input handling, calculations, and logical problem-solving
+                        while providing a simple and user-friendly interface.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-heading reveal">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info reveal">
+                    <div class="contact-item">
+                        <span class="contact-icon">&#9993;</span>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:snvarshita18@gmail.com">snvarshita18@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">&#128101;</span>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/varshita-seetamraju-b10456364" target="_blank" rel="noopener noreferrer">
+                                varshita-seetamraju
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">&#128205;</span>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Hyderabad, Telangana</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Contact Form -->
+                <form id="contact-form" class="contact-form reveal" onsubmit="return handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="form-name">Name</label>
+                        <input type="text" id="form-name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email">Email</label>
+                        <input type="email" id="form-email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message">Message</label>
+                        <textarea id="form-message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" id="form-submit" class="btn btn-primary btn-full">Send Message</button>
+                    <p id="form-success" class="form-success" style="display:none;">Thanks for reaching out! I'll get back to you soon.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- ========== FOOTER ========== -->
+    <footer id="footer">
+        <p>&copy; 2026 Seetamraju Naga Varshita. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
